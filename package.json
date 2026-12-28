@@ -1,0 +1,30 @@
+{
+  "name": "@keychord/chordtest",
+  "version": "0.0.0",
+  "private": true,
+  "bin": {
+    "chordtest": "./src/cli.ts"
+  },
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./behavior": "./src/behavior.ts",
+    "./runtime": "./src/runtime.ts",
+    "./vm": "./src/vm.ts",
+    "./macos": "./src/macos.ts",
+    "./patterns": "./src/patterns.ts",
+    "./preload": "./src/preload.ts",
+    "./test": "./src/test.ts"
+  },
+  "scripts": {
+    "test": "bun test --isolate"
+  },
+  "dependencies": {
+    "@keychord/config": "catalog:",
+    "@sinonjs/fake-timers": "15.4.0"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "vite-plus": "catalog:"
+  }
+}
